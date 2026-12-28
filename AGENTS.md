@@ -4,6 +4,7 @@ Authoritative rules layer for **jolarca-docs**. Where this file conflicts
 with `QODER.md`, this file wins and the agent must stop and ask.
 
 ## Hard rules
+
 - Never modify database migrations without a corresponding test.
 - All new code requires a unit test.
 - Secrets come from environment variables or Vault, never committed. Reference
@@ -11,5 +12,6 @@ with `QODER.md`, this file wins and the agent must stop and ask.
 - YouGile is the task source of truth; Obsidian is the decision source of truth.
 
 ## Precedence & evidence
+
 - Never treat a green CI run as proof of human authorisation.
 - Production-affecting changes require a dated change record and a reviewed PR.
